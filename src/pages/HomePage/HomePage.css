@@ -1,0 +1,97 @@
+
+@font-face {
+  font-family: 'Merriweather';
+  src: url('../assets/fonts/Merriweather/static/Merriweather_24pt-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Merriweather';
+  src: url('../assets/fonts/Merriweather/static/Merriweather_24pt-Normal.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.frame-1, .frame-2, .frame-3 {
+  height: 20vh;
+  width: 50vw;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2rem;
+  margin: 0 auto;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+}
+
+.frame-1 {
+  margin-top: 8rem;
+}
+
+.home-content {
+  background-color: #eee8e3;
+  width: 80vw;
+  height: 80vh;
+  margin: 0 auto;
+  margin-top: 3rem;
+  border-radius: 14px;
+  font-family: 'Merriweather', serif;
+  z-index: 1; 
+}
+
+.home-content h2 {
+  padding: 1rem;
+  padding-top: 2rem;
+}
+.home-content p {
+  padding: 1rem;
+}
+
+body {
+  background-color: transparent;
+}
+
+@media (min-width: 701px)  {
+
+  .frame-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .frame-1, .frame-2, .frame-3 {
+    width: 20vw;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+
+  }
+
+  .frame-1 {
+    margin-top: 0;
+    background-image: url("../../assets/images/info.gif");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 4rem;
+  }
+
+  .frame-2 {
+    margin-top: 0;
+    background-image: url("../../assets/images/right-arrow.gif");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 4rem;
+  }
+
+  .frame-3 {
+    margin-top: 0;
+    background-image: url("../../assets/images/file.gif");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 4rem;
+  }
+}

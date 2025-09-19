@@ -1,0 +1,18 @@
+
+.desktop-menu {
+  display: flex;
+  gap: 1rem;
+  background: none; /* synlig bakgrund */
+  padding: 1rem;
+
+  position: fixed;  /* gör att den sitter fast på skärmen */
+  top: 0;           /* längst upp */
+  left: 0;          /* längst till vänster */
+  z-index: 1000;    /* ligger ovanpå annat innehåll */
+}
+
+.desktop-menu a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  }
+

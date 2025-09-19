@@ -1,0 +1,27 @@
+.autumn-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -2;
+  pointer-events: none;
+  background: linear-gradient(
+    270deg,
+    #1e1226,  /* mörkbrun */
+    #361919,  /* varm brun/orange */
+    #5b1a01,  /* dämpad röd/orange */
+    #000000,  /* djup röd/mörk vinröd */
+    #2c1a2b   /* mörk lila/blå som kvällston */
+  );
+  background-size: 1000% 1000%;
+  animation: autumnShift 30s ease infinite;
+}
+
+@keyframes autumnShift {
+  0% { background-position: 0% 50%; }
+  25% { background-position: 50% 50%; }
+  50% { background-position: 100% 50%; }
+  75% { background-position: 50% 50%; }
+  100% { background-position: 0% 50%; }
+}

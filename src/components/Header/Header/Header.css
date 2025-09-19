@@ -1,0 +1,88 @@
+
+
+
+
+
+body {
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  display: block;
+  
+}
+
+
+.header-container {
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 3rem;
+  z-index: 1;
+  
+}
+
+.front-text {
+  padding: 20px;
+  text-align: left;
+  height: auto;
+  width: auto;
+  animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.front-text h2, .front-text p {
+  margin: 0 auto;
+}
+
+.front-text h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(27, 100, 163, 0.7);
+  margin-bottom: 0.5rem;
+}
+
+
+.front-text p {
+  font-size: 1.2rem;
+  color: #cccccc;  /* ljusgrå istället för hård vit */
+  margin: 0.4rem 0;
+}
+
+
+
+.header-photo {
+  background-image: none;
+  background-size: cover;
+  background-position: center;
+  background-repeat: none;
+
+  
+  height: 20vh;
+  width: 80vw;
+  margin: 0 auto;
+  margin-top: 13rem;
+  margin-bottom: 0;
+  border-radius: 14px;
+}
+
+@media (min-width: 701px) {
+
+.menu-wrapper {
+  background-color: #1b64a3;
+  width: 100vw;
+  height: 10vh;
+  margin: 0 auto;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+}
+
